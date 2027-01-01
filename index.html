@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Mệnh đồ</title>
+<meta name="claude:search" content="Game nhập vai chữ trên web dựng từ truyện người chơi nạp vào. Người chơi gieo ngẫu nhiên xuất thân, thiên phú, cảnh ngộ rồi chọn hành động; AI viết tiếp câu chuyện theo từng lựa chọn, kèm tranh minh họa nhân vật và cảnh. Có xưởng vẽ nhân vật theo lời tả và công cụ lấy truyện từ trang web thành tệp TXT, EPUB. Interactive fiction, text RPG, truyện tương tác, tiên hiệp.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400;7..72,600&family=Phudu:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar"><a class="logo" href="#tu-truyen">Mệnh đồ</a>
+<nav aria-label="Chính"><a href="#tu-truyen">Tủ truyện</a><a href="#xuong-ve">Xưởng vẽ</a><a href="#lay-truyen">Lấy truyện</a><a href="#cai-dat">Cài đặt AI</a></nav></header>
+<main id="main" tabindex="-1"><p class="wrap">Đang mở…</p></main>
+<dialog id="sheet" aria-labelledby="sheettitle"><div class="shead"><h2 id="sheettitle"></h2><button id="sheetx" class="ghost" type="button">Đóng</button></div><div id="sheetbody"></div></dialog>
+<dialog id="viewer" aria-label="Xem hình"><div id="viewbox"></div><div class="vfoot"><p id="viewcap"></p><div class="row"><button id="viewsave" type="button">Lưu ảnh</button><button id="viewx" class="ghost" type="button">Đóng</button></div></div></dialog>
+<p id="toast" role="status" aria-live="polite"></p>
+<script src="portrait.js"></script>
+<script src="scene.js"></script>
+<script src="studio3d.js"></script>
+<script src="reader.js"></script>
+<script src="book.js"></script>
+<script src="world-demo.js"></script>
+<script src="brain.js"></script>
+<script src="store.js"></script>
+<script src="ai.js"></script>
+<script src="pic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
